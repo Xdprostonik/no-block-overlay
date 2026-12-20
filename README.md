@@ -1,9 +1,7 @@
 # No Block Overlay
 
-## Setup
+A client-side Fabric mod that removes selected block and fluid overlays, submerged fog, and portal distortion while the player or camera is inside a covered medium. It applies maximum lightmap brightness in that state, but preserves fire, nausea, blindness, and darkness effects. It does not change gameplay mechanics.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+Toggle the effect with the `=` key by default. The key can be rebound in Minecraft's Controls menu. The enabled state is stored in `config/no-block-overlay.json`.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+The project targets Minecraft 1.21.4 with Yarn 1.21.4+build.8 and Java 21.

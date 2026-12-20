@@ -1,14 +1,17 @@
 {
 	"required": true,
 	"package": "com.example.noblockoverlay.mixin",
+	"refmap": "no-block-overlay.refmap.json",
 	"compatibilityLevel": "JAVA_21",
-	"mixins": [
-		"ExampleMixin"
+	"client": [
+		"InGameOverlayRendererMixin",
+		"InGameHudMixin",
+		"BackgroundRendererMixin",
+		"LightmapTextureManagerMixin",
+		"GameRendererMixin",
+		"WorldRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
 	}
 }
