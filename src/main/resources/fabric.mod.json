@@ -3,20 +3,14 @@
 	"id": "no-block-overlay",
 	"version": "${version}",
 	"name": "No Block Overlay",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
+	"description": "Removes selected client-side block and fluid overlays without changing gameplay.",
+	"authors": [],
 	"license": "CC0-1.0",
 	"icon": "assets/no-block-overlay/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.example.noblockoverlay.NoBlockOverlay"
+		"client": [
+			"com.example.noblockoverlay.NoBlockOverlayClient"
 		]
 	},
 	"mixins": [
